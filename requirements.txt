@@ -1,0 +1,12 @@
+streamlit
+plotly
+langchain-google-genai
+python-dotenv
+pytest
+jsonschema
+flake8
+mypy
+uvicorn
+fastapi
+types-cachetools
+types-requests
